@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://www.guaikei.com/skills/dy-watch-pay/output_envelope.schema.json",
-  "title": "dy-watch-pay stdout envelope",
+  "$id": "https://www.guaikei.com/skills/douyin-pay/output_envelope.schema.json",
+  "title": "douyin-pay stdout envelope",
   "type": "object",
   "required": ["status", "error_code", "message"],
   "properties": {

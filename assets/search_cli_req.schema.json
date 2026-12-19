@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://www.guaikei.com/skills/dy-watch-pay/search_cli_req.schema.json",
-  "title": "dy-watch-pay search paid body",
+  "$id": "https://www.guaikei.com/skills/douyin-pay/search_cli_req.schema.json",
+  "title": "douyin-pay search paid body",
   "type": "object",
   "required": ["skill_id", "skill_version", "action", "keyword", "limit"],
   "properties": {
-    "skill_id": { "const": "dy-watch-pay" },
+    "skill_id": { "const": "douyin-pay" },
     "skill_version": { "type": "string" },
     "action": { "const": "search" },
     "keyword": { "type": "string", "minLength": 1, "maxLength": 50 },
